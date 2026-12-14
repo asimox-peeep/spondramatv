@@ -1,0 +1,10 @@
+{
+  "name": "SPONDRAMATV",
+  "short_name": "SPONDRAMA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#100d18",
+  "description": "Your World of Movies & Dramas",
+  "icons": []
+}
